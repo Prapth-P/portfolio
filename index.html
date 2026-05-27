@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prapth P. | React & Frontend Developer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Prapth P., a creative Frontend Developer specializing in React, HTML5, CSS3, and modern interactive web experiences.">
+    <meta name="keywords" content="Prapth P, React Developer, Frontend Engineer, Web Designer, HTML CSS Portfolio, Creative Developer">
+    <meta name="author" content="Prapth P.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Prapth P. | React & Frontend Developer Portfolio">
+    <meta property="og:description" content="Explore the creative frontend work of Prapth P. specializing in React, HTML5, CSS3, and interactive interfaces.">
+    <meta property="og:image" content="assets/avatar.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Prapth P. | React & Frontend Developer Portfolio">
+    <meta property="twitter:description" content="Explore the creative frontend work of Prapth P. specializing in React, HTML5, CSS3, and interactive interfaces.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing Custom Cursor -->
+    <div class="cursor-follower" id="custom-cursor"></div>
+    <div class="cursor-dot" id="custom-dot"></div>
+
+    <!-- Background Decorative Orbs -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo" id="header-logo">
+                <span class="logo-accent">&lt;</span>Prapth<span class="logo-accent">.P /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home"  class="nav-link active" id="nav-link-home">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link" id="nav-link-projects">Projects</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link" id="nav-link-experience">Experience</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section full-height">
+            <div class="container hero-container grid-2">
+                <div class="hero-content reveal">
+                    <div class="welcome-badge" id="hero-welcome">
+                        <span class="badge-dot"></span>
+                        Available for Frontend Roles
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Prapth P.</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typewriter-text" id="typewriter" data-words='["React Developer", "HTML & CSS Expert", "UI/UX Engineer", "Creative Tech Enthusiast"]'></span><span class="typewriter-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Building gorgeous, high-performance, and pixel-perfect web experiences. Specializing in advanced React application architectures, pristine responsive layouts using modern CSS, and rich micro-interactions.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+                            View Work <i class="fa-solid fa-arrow-right icon-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline" id="btn-hero-contact">
+                            Let's Connect
+                        </a>
+                    </div>
+                    
+                    <!-- Stats Grid -->
+                    <div class="hero-stats grid-3">
+                        <div class="stat-card">
+                            <span class="stat-num" id="stat-projects">15+</span>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num" id="stat-tech">99%</span>
+                            <span class="stat-label">React Mastery</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num" id="stat-speed">60fps</span>
+                            <span class="stat-label">Smooth Interfaces</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="avatar-card-container">
+                        <div class="glowing-border-element"></div>
+                        <div class="avatar-card">
+                            <img src="deadpool.jfif" alt="Prapth P. Avatar" class="avatar-img" id="avatar-image">
+                            <div class="avatar-tag html-tag" style="top: 15%; left: -5%;"><i class="fa-brands fa-html5"></i> HTML5</div>
+                            <div class="avatar-tag css-tag" style="bottom: 25%; right: -5%;"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                            <div class="avatar-tag react-tag" style="top: 40%; right: -10%;"><i class="fa-brands fa-react"></i> React</div>
+                            <div class="avatar-tag js-tag" style="bottom: 10%; left: -2%;"><i class="fa-brands fa-js"></i> JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" id="scroll-indicator" aria-label="Scroll Down">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-arrow"></span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Bridging Code and <span class="gradient-text">Aesthetic Design</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid grid-2">
+                    <div class="about-text-content reveal">
+                        <p class="lead-paragraph">
+                            I am a Frontend Developer with a deep-seated love for writing elegant code that produces visually stunning and responsive web systems.
+                        </p>
+                        <p class="regular-paragraph">
+                            My journey is anchored in mastering **HTML** and **CSS** for flawless structuring and design layout, coupled with **React** to develop dynamic, modular, and robust single-page applications. I enjoy solving complex structural challenges and keeping code clean, maintainable, and dry.
+                        </p>
+                        <p class="regular-paragraph">
+                            Whether it's wiring up custom React hooks for intricate app states, architecting CSS variables for dynamic themes, or building custom fluid grid layouts, I aim for flawless visual delivery and exceptional performance.
+                        </p>
+                        
+                        <div class="about-values grid-2">
+                            <div class="value-item">
+                                <div class="value-icon"><i class="fa-solid fa-code"></i></div>
+                                <div class="value-info">
+                                    <h4 class="value-title">Modular Architecture</h4>
+                                    <p class="value-desc">Reusable React components structured for maximum speed and scale.</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <div class="value-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                <div class="value-info">
+                                    <h4 class="value-title">Visually Captivating</h4>
+                                    <p class="value-desc">Crafting rich glassmorphism interfaces, smooth transitions, and premium looks.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-container reveal">
+                        <div class="glass-card info-card">
+                            <h3 class="info-card-title">My Philosophy</h3>
+                            <p class="info-card-text">"The interface is the bridge between human ingenuity and machines. A flawless bridge should not only be structurally bulletproof but also a joy to cross."</p>
+                            
+                            <ul class="personal-details-list">
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-user-tag detail-icon"></i> Role:</span>
+                                    <span class="detail-val">React & Frontend Engineer</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-envelope detail-icon"></i> Email:</span>
+                                    <span class="detail-val"><a href="mailto:prapth.p@example.com">prapth.p@example.com</a></span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-location-dot detail-icon"></i> Location:</span>
+                                    <span class="detail-val">India</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-briefcase detail-icon"></i> Freelance:</span>
+                                    <span class="detail-val badge-green">Available</span>
+                                </li>
+                            </ul>
+
+                            <div class="resume-download-wrapper">
+                                <a href="#" class="btn btn-primary btn-full" id="btn-download-resume">
+                                    <i class="fa-solid fa-file-arrow-down icon-left"></i> Download Resume
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">My Arsenal</span>
+                    <h2 class="section-title">
+  <span style="background:rgb(158, 15, 214); color:white; padding:4px 8px; border-radius:6px;">
+    Proficiencies
+  </span>
+  &amp;
+  <span class="gradient-text">Core Technologies</span>
+</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid grid-2">
+                    <div class="skills-bars-container reveal">
+                        <h3 class="skills-sub-title">Technical Expertise</h3>
+                        <p class="skills-sub-desc">Here's a breakdown of my engineering core skills. My focus is on creating modular frontend structures.</p>
+                        
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-react react-color icon-left"></i> React.js</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill progress-react" style="width: 0%" data-progress="95%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-html5 html-color icon-left"></i> HTML5 (Semantic &amp; SEO)</span>
+                                <span class="skill-percent">98%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill progress-html" style="width: 0%" data-progress="98%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-css3-alt css-color icon-left"></i> CSS3 (Grid, Flex, Keyframes)</span>
+                                <span class="skill-percent">98%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill progress-css" style="width: 0%" data-progress="98%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-js js-color icon-left"></i> JavaScript (ES6+ / Web APIs)</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill progress-js" style="width: 0%" data-progress="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-cards reveal">
+                        <h3 class="skills-sub-title">Development Workflow</h3>
+                        <p class="skills-sub-desc">My developer workflow centers around creating scalable structures, responsive designs, and clean rendering performance.</p>
+
+                        <div class="workflow-grid grid-2">
+                            <div class="glass-card workflow-card">
+                                <div class="workflow-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                                <h4 class="workflow-title">Responsive Everything</h4>
+                                <p class="workflow-desc">Fluid grids, mobile-first design, and seamless scaling across all displays.</p>
+                            </div>
+
+                            <div class="glass-card workflow-card">
+                                <div class="workflow-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                                <h4 class="workflow-title">Optimized Paint Times</h4>
+                                <p class="workflow-desc">Minimized DOM complexity, smooth 60fps renders, and highly optimized styles.</p>
+                            </div>
+
+                            <div class="glass-card workflow-card">
+                                <div class="workflow-icon"><i class="fa-solid fa-cubes"></i></div>
+                                <h4 class="workflow-title">State Management</h4>
+                                <p class="workflow-desc">Clean React Context, hooks, Redux and state flows that make applications a breeze to maintain.</p>
+                            </div>
+
+                            <div class="glass-card workflow-card">
+                                <div class="workflow-icon"><i class="fa-solid fa-universal-access"></i></div>
+                                <h4 class="workflow-title">W3C Compliance</h4>
+                                <p class="workflow-desc">Semantic HTML5, deep accessibility tags, clean cross-browser compatibility.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Stunning Work &amp; <span class="gradient-text">Recent Innovations</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Filters -->
+                <div class="projects-filters reveal" id="projects-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="react">React Apps</button>
+                    <button class="filter-btn" data-filter="design">HTML5 &amp; CSS3</button>
+                    <button class="filter-btn" data-filter="interactive">Interactive</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid grid-3 reveal" id="projects-grid">
+                    
+                    <!-- Project 1: React Dashboard -->
+                    <div class="project-card filter-item react" data-id="1" id="project-card-1">
+                        <div class="project-img-wrapper">
+                            <img src="assets/proj_react_dash.jpg" alt="React Analytics Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <span class="btn-project-view">View Details</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">React App</span>
+                            <h3 class="project-card-title">React Analytics Dashboard</h3>
+                            <p class="project-card-desc">A premium SaaS analytics dashboard. Highly responsive charts and customizable dashboard panels.</p>
+                            <div class="project-tags">
+                                <span class="project-tag-badge">React</span>
+                                <span class="project-tag-badge">CSS Grid</span>
+                                <span class="project-tag-badge">Context API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: E-Commerce Glass UI -->
+                    <div class="project-card filter-item design" data-id="2" id="project-card-2">
+                        <div class="project-img-wrapper">
+                            <img src="assets/proj_commerce.jpg" alt="Futuristic E-Commerce" class="project-img">
+                            <div class="project-overlay">
+                                <span class="btn-project-view">View Details</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">HTML5 &amp; CSS3</span>
+                            <h3 class="project-card-title">Glassmorphic Shop Portal</h3>
+                            <p class="project-card-desc">High-end product detail showcase utilizing extreme CSS backdrop-filters, custom borders, and slide-in keyframes.</p>
+                            <div class="project-tags">
+                                <span class="project-tag-badge">HTML5</span>
+                                <span class="project-tag-badge">Vanilla CSS</span>
+                                <span class="project-tag-badge">Transitions</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Interactive Components -->
+                    <div class="project-card filter-item interactive react" data-id="3" id="project-card-3">
+                        <div class="project-img-wrapper">
+                            <img src="assets/proj_interactive.jpg" alt="Interactive UI Studio" class="project-img">
+                            <div class="project-overlay">
+                                <span class="btn-project-view">View Details</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Interactive React</span>
+                            <h3 class="project-card-title">Component UI Studio</h3>
+                            <p class="project-card-desc">Interactive dashboard showcase for custom React state toggles, sliding grids, animated progress gauges, and real-time design editors.</p>
+                            <div class="project-tags">
+                                <span class="project-tag-badge">React Hooks</span>
+                                <span class="project-tag-badge">CSS Variables</span>
+                                <span class="project-tag-badge">DOM Physics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience / Education Timeline -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Timeline</span>
+                    <h2 class="section-title">My Creative &amp; <span class="gradient-text">Academic Roadmap</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline-container reveal">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item timeline-left">
+                        <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-date">2024 - Present</span>
+                            <h3 class="timeline-title">B.Tech in Computer Science</h3>
+                            <span class="timeline-subtitle">Major in Software Engineering</span>
+                            <p class="timeline-desc">Focusing on modern software methodologies, algorithmic analysis, and deep dive into web architectures, especially focusing on declarative state mechanics using React.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item timeline-right">
+                        <div class="timeline-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3 class="timeline-title">Freelance Frontend Developer</h3>
+                            <span class="timeline-subtitle">Self-Employed / Remote</span>
+                            <p class="timeline-desc">Building beautiful responsive websites for diverse clients. Architecting performant websites from scratch using clean HTML and CSS, and scaling them to fully fledged single page React applications.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item timeline-left">
+                        <div class="timeline-icon"><i class="fa-solid fa-code-fork"></i></div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-date">2022 - 2023</span>
+                            <h3 class="timeline-title">Open Source React Contributor</h3>
+                            <span class="timeline-subtitle">GitHub Communities</span>
+                            <p class="timeline-desc">Contributing clean React components, fixing critical responsive styling issues in popular template repos, and authoring accessible CSS frameworks for the developer community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Initiate a <span class="gradient-text">Conversation</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid grid-2">
+                    <div class="contact-info reveal">
+                        <h3 class="contact-sub-title">Have a project or opportunity?</h3>
+                        <p class="contact-sub-desc">I am currently open to internship offers, frontend developer roles, and freelance consulting projects. Reach out, let's build something brilliant together.</p>
+                        
+                        <div class="contact-info-list">
+                            <div class="info-list-item">
+                                <div class="info-list-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                                <div class="info-list-text">
+                                    <span>Direct Email</span>
+                                    <a href="mailto:prapth.p@example.com">prapth.p@example.com</a>
+                                </div>
+                            </div>
+
+                            <div class="info-list-item">
+                                <div class="info-list-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+                                <div class="info-list-text">
+                                    <span>Home Location</span>
+                                    <span>Karnataka, India</span>
+                                </div>
+                            </div>
+
+                            <div class="info-list-item">
+                                <div class="info-list-icon"><i class="fa-solid fa-globe"></i></div>
+                                <div class="info-list-text">
+                                    <span>Online Handle</span>
+                                    <span>@prapth_codes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <h4 class="social-title">Follow my journey:</h4>
+                            <div class="social-row">
+                                <a href="https://github.com" target="_blank" class="social-circle" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://linkedin.com" target="_blank" class="social-circle" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://twitter.com" target="_blank" class="social-circle" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="https://codepen.io" target="_blank" class="social-circle" aria-label="CodePen"><i class="fa-brands fa-codepen"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container reveal">
+                        <div class="glass-card contact-form-card">
+                            <form id="contact-form" class="contact-form" action="#" method="POST" novalidate>
+                                <div class="form-row">
+                                    <div class="input-group">
+                                        <input type="text" id="contact-name" name="name" required placeholder=" ">
+                                        <label for="contact-name">Your Full Name</label>
+                                        <span class="focus-line"></span>
+                                        <span class="validation-msg">Name is required</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="input-group">
+                                        <input type="email" id="contact-email" name="email" required placeholder=" ">
+                                        <label for="contact-email">Email Address</label>
+                                        <span class="focus-line"></span>
+                                        <span class="validation-msg">Valid email is required</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="input-group">
+                                        <input type="text" id="contact-subject" name="subject" required placeholder=" ">
+                                        <label for="contact-subject">Topic / Subject</label>
+                                        <span class="focus-line"></span>
+                                        <span class="validation-msg">Subject is required</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="input-group">
+                                        <textarea id="contact-message" name="message" required placeholder=" " rows="4"></textarea>
+                                        <label for="contact-message">Detail Message</label>
+                                        <span class="focus-line"></span>
+                                        <span class="validation-msg">Message cannot be empty</span>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-full btn-submit" id="btn-submit-form">
+                                    <span>Send Message</span>
+                                    <i class="fa-solid fa-paper-plane icon-right submit-icon"></i>
+                                    <span class="spinner-loader hide"></span>
+                                </button>
+                                
+                                <div class="form-status-alert hide" id="form-status-alert">
+                                    <div class="alert-content">
+                                        <i class="fa-solid fa-circle-check alert-icon"></i>
+                                        <span class="alert-message">Message transmitted successfully! I will reach out soon.</span>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Prapth<span class="logo-accent">.P /&gt;</span>
+                </a>
+                <p class="footer-desc">Crafting beautiful interfaces, engineering performant web systems, specializing in React, HTML & CSS.</p>
+            </div>
+            
+            <div class="footer-right">
+                <ul class="footer-nav">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Timeline</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="copyright">
+                    &copy; 2026 Prapth P. All rights reserved. Crafted with raw HTML, CSS & JS.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close Project Modal">&times;</button>
+            <div class="modal-content-wrapper">
+                <div class="modal-img-container">
+                    <img src="" alt="Project Preview" id="modal-project-img" class="modal-img">
+                </div>
+                <div class="modal-body">
+                    <span class="modal-category" id="modal-project-category">React App</span>
+                    <h2 class="modal-title" id="modal-project-title">React Analytics Dashboard</h2>
+                    <div class="modal-tags" id="modal-project-tags">
+                        <span class="project-tag-badge">React</span>
+                        <span class="project-tag-badge">Redux</span>
+                    </div>
+                    <div class="modal-divider"></div>
+                    <div class="modal-grid grid-2">
+                        <div class="modal-desc-col">
+                            <h4 class="modal-section-title">Overview</h4>
+                            <p class="modal-desc" id="modal-project-desc">A premium SaaS analytics dashboard with interactive components.</p>
+                        </div>
+                        <div class="modal-details-col">
+                            <h4 class="modal-section-title">Key Features</h4>
+                            <ul class="modal-features-list" id="modal-project-features">
+                                <li>Real-time component updates</li>
+                                <li>Custom dark glass layout themes</li>
+                                <li>Fully responsive grid dashboard widget rendering</li>
+                            </ul>
+                            
+                            <div class="modal-links">
+                                <a href="https://github.com" target="_blank" class="btn btn-outline btn-sm" id="modal-code-link">
+                                    <i class="fa-brands fa-github icon-left"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-primary btn-sm" id="modal-live-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square icon-left"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
